@@ -1,0 +1,13 @@
+# Gno local/editor artifacts
+.gno/
+*.log
+*.out
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets (never commit)
+*-key-BACKUP.txt
+*keypass*.txt
+*.pass
