@@ -12,6 +12,7 @@ order book, no external oracle — the odds are set by the crowd.
 
 ## Live
 
+- **Demo video:** <https://youtu.be/kTZxi2hpP50>
 - **Mainnet:** <https://gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/oddfaber2>
 - **Mainnet markets:** <https://gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/oddfaber2:1> ·
   <https://gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/oddfaber2:2> ·
