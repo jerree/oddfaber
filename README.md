@@ -18,7 +18,10 @@ order book, no external oracle — the odds are set by the crowd.
   <https://gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/oddfaber2:2> ·
   <https://gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/oddfaber2:3>
 - **Testnet (Onyx):** <https://onyx.testnets.gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/v10/oddfaber>
-- **Testnet example market:** <https://onyx.testnets.gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/v10/oddfaber:1>
+- **Testnet example markets (open until Dec 31):**
+  <https://onyx.testnets.gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/v10/oddfaber:4> ·
+  <https://onyx.testnets.gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/v10/oddfaber:5>
+- **Testnet resolved example:** <https://onyx.testnets.gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/v10/oddfaber:1>
 
 Note gnoweb addresses a sub-page with a colon, e.g. `…/oddfaber:1`.
 
