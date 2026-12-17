@@ -1,3 +1,5 @@
+![OddFaber: the crowd forges the odds](assets/banner.svg)
+
 # OddFaber
 
 **Pari-mutuel prediction markets, on-chain.** OddFaber is a self-contained
@@ -10,12 +12,12 @@ order book, no external oracle — the odds are set by the crowd.
 
 ## Live
 
-- **Testnet (Onyx):** <https://onyx.testnets.gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/v10/oddfaber>
-- **Example market:** <https://onyx.testnets.gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/v10/oddfaber:1>
 - **Mainnet:** <https://gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/oddfaber2>
 - **Mainnet markets:** <https://gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/oddfaber2:1> ·
   <https://gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/oddfaber2:2> ·
   <https://gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/oddfaber2:3>
+- **Testnet (Onyx):** <https://onyx.testnets.gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/v10/oddfaber>
+- **Testnet example market:** <https://onyx.testnets.gno.land/r/g1c0vwq2rcfr35a5lkfqg442gk9manaqsh9fld49/v10/oddfaber:1>
 
 Note gnoweb addresses a sub-page with a colon, e.g. `…/oddfaber:1`.
 
@@ -100,6 +102,8 @@ So `yesPool = 40`, `noPool = 60`, `totalPool = 100`. If the market resolves
 | `oddfaber.gno` | The realm: markets, betting, resolution, payouts, rendering. |
 | `oddfaber_test.gno` | Tests for the payout/odds math and status transitions. |
 | `gnomod.toml` | Package path and Gno language version. |
+| `assets/banner.svg` | Banner shown at the top of this README. |
+| `LICENSE` | MIT license. |
 
 ## Using it on gnoweb
 
